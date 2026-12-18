@@ -25,3 +25,6 @@ pip install -r requirements.txt
 python3 simulation.py
 
 The animation is saved to outputs/drone_follow.gif.
+
+## Simulation Preview
+![Leader-Follower UAV Simulation](outputs/drone_follow.gif)
